@@ -1,0 +1,142 @@
+====================================================
+REACT INTERVIEW QUESTIONS (BEGINNER → ADVANCED)
+====================================================
+
+BEGINNER LEVEL
+---------------
+
+1. What is React?
+2. Why is React called a library and not a framework?
+3. What is JSX?
+4. Can browsers understand JSX directly?
+5. What is a React component?
+6. Difference between functional and class components
+7. What are props?
+8. What is state?
+9. Difference between props and state
+10. Why should state not be mutated directly?
+11. What is useState hook?
+12. Why does React use Virtual DOM?
+13. Difference between Virtual DOM and Real DOM
+14. What is key in React lists?
+15. Why keys are important?
+16. What is conditional rendering?
+17. What is onClick in React?
+18. Why do we use event.preventDefault()?
+19. What is a controlled component?
+20. What is an uncontrolled component?
+
+INTERMEDIATE LEVEL
+------------------
+
+HOOKS
+-----
+21. What is useEffect?
+22. When does useEffect run?
+23. What happens if dependency array is empty?
+24. What happens if dependency array is not provided?
+25. Why cleanup function is used in useEffect?
+26. What is useRef?
+27. Difference between useRef and useState
+28. What is useContext?
+29. What problem does Context API solve?
+
+STATE & RENDERING
+-----------------
+30. What causes a component to re-render?
+31. How to prevent unnecessary re-renders?
+32. What is React.memo?
+33. What is useMemo?
+34. What is useCallback?
+35. Difference between useMemo and useCallback
+36. Why state updates are asynchronous?
+37. What is batching in React?
+
+FORMS & EVENTS
+--------------
+38. How do you handle forms in React?
+39. Difference between controlled and uncontrolled forms
+40. How do you validate forms in React?
+41. What is synthetic event?
+
+ADVANCED LEVEL
+---------------
+
+ARCHITECTURE & PERFORMANCE
+--------------------------
+42. What is reconciliation?
+43. How React decides what to re-render?
+44. What is diffing algorithm?
+45. What is React Fiber?
+46. How do you optimize React performance?
+47. What are pure components?
+48. What is lazy loading?
+49. What is code splitting?
+50. What is React.lazy?
+51. What is Suspense?
+
+API & DATA HANDLING
+-------------------
+52. How do you make API calls in React?
+53. Why API calls are made inside useEffect?
+54. Difference between GET and POST
+55. How do you handle loading and error states?
+56. How do you cancel API requests?
+57. What is debounce?
+58. What is throttle?
+
+ROUTING
+--------
+59. What is React Router?
+60. Difference between BrowserRouter and HashRouter
+61. What is useParams?
+62. What is useNavigate?
+63. What are protected routes?
+64. How do you implement protected routes?
+
+REAL-WORLD / PRACTICAL
+----------------------
+65. How do you structure a React project?
+66. How do you manage environment variables?
+67. How do you handle authentication in React?
+68. Where should tokens be stored (localStorage vs cookies)?
+69. How do you handle CORS issues?
+70. How do you deploy a React application?
+71. How do you debug React applications?
+72. How do you handle global state?
+
+REACT + JAVASCRIPT (IMPORTANT)
+------------------------------
+73. Difference between == and ===
+74. What is closure?
+75. What is hoisting?
+76. What is event bubbling?
+77. Difference between map, forEach, filter
+78. Difference between let, var, const
+79. What is async/await?
+80. What is Promise?
+
+SCENARIO-BASED QUESTIONS
+------------------------
+81. How do you prevent multiple API calls on button click?
+82. Page refresh clears state – how to persist data?
+83. Component re-renders too much – how do you fix it?
+84. API fails – how do you handle UI?
+85. How to share data between sibling components?
+86. What is lifting state up?
+87. How do you show loader properly?
+88. How do you handle backend validation errors?
+
+INTERVIEWER FAVORITES
+---------------------
+89. Why were hooks introduced?
+90. Why is React fast?
+91. Difference between SPA and MPA
+92. How React handles state internally?
+93. When should you NOT use React?
+94. React vs Angular vs Vue
+95. What are React best practices?
+
+====================================================
+END
+====================================================
